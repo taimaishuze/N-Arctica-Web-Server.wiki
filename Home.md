@@ -1,4 +1,4 @@
-# Welcome to the N-Arctica-Web-Server wiki!
+# Welcome to the N-Arctica-Web-Server wiki page!
 
 ## Our webpage: [N-Arctica Github](https://sootsplash.csci2461.com/nartica.html)
 
