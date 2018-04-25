@@ -48,11 +48,11 @@ You should then be able to request your first document via the URL http://localh
 ```shell
 $ PREFIX/bin/apachectl -k stop
 ```
-### Secureing Apache
+### Securing Apache
 
 By: rarar0
 
-Original soruce for the documentation: https://github.com/rarar0/TFTPslackersOops/edit/master/DocumentationHTTPS.md
+Original source for the documentation: https://github.com/rarar0/TFTPslackersOops/edit/master/DocumentationHTTPS.md
 
 Matthew directed me toward this source on how to use certbot: 
 
