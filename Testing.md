@@ -1,7 +1,7 @@
 ## Don Yang
 
 My role:
-* Creating the website with basic menu system
+* Creating the website with basic a menu system
 * Designing the homepage of the website
 * Uploading and Updating the webpage to the server
 ***
