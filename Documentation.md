@@ -24,31 +24,16 @@ The Platform we use:
 Markup language for the web site:
 * [HTML](https://www.w3.org/TR/html52/)
 
-OS we are running Apache on:
-Linux (Unsure of which one it is.)
+OS we are running Apache on: Ubuntu
 
 ***
 
 # Apache Documentation
 
+### How Apache is Running
+/etc/apache2/sites-enabled$ nano 000-default.conf
 
-### Installing Apache
-
-The link below is possibly how they installed Apache:
-
-_https://httpd.apache.org/docs/2.4/getting-started.html#page-header_
-
-### Starting and Stopping Apache
-
-Now you can start your Apache HTTP server by immediately running:
-```shell
-$ PREFIX/bin/apachectl -k start
-```
-You should then be able to request your first document via the URL http://localhost/. The web page you see is located under the DocumentRoot, which will usually be PREFIX/htdocs/. Then stop the server again by running:
-```shell
-$ PREFIX/bin/apachectl -k stop
-```
-### Securing Apache
+# Securing The Website
 
 By: rarar0
 
