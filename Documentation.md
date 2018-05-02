@@ -10,7 +10,7 @@ Website: _https://sootsplash.csci2461.com/nartica.html_
 
 The Platform we use:
 
-* Apache
+* Apache 2.4
 
 Markup language for the web site:
 * [HTML](https://www.w3.org/TR/html52/)
@@ -21,8 +21,13 @@ OS we are running Apache on: Ubuntu
 
 # Apache Documentation
 
-### How Apache is Running
-/etc/apache2/sites-enabled$ nano 000-default.conf
+All purpose Apache documentation
+
+[Apache](https://httpd.apache.org/docs/2.4/)
+
+### How Apache work
+
+DocumentRoot /var/www/html
 
 # Securing The Website
 
@@ -77,13 +82,6 @@ SSL certificate!
 
 
 ![](https://i.imgur.com/pocPsdK.png)
-
-### Trouble Shooting Apache
-
-[Apache Website](https://httpd.apache.org/docs/2.4/)
-
-***
-### Deployment
 
 ### Copyright & License
  This work is licensed Apache License Version 2.0 
