@@ -54,14 +54,16 @@ STEPS TO EDIT WEBPAGE VIA TERMINAL:
 ***
 
 STEPS TO EDIT THE WEBPAGE VIA GITHUB:
+
 > 1. Log in to your Github account [https://github.com/](https://github.com/)
 > 2. Navigate to the correct repository [https://github.com/taimaishuze/sootsplash.html](https://github.com/taimaishuze/sootsplash.html)
-> 3. ljndnfjnfjngldfnglkdfnnglkdfs
-> 4. jnfdkjfnlndfjfkfiririrkdjlf
-> 5. kjdkjjdfngndfnglkmgkdmfgkmd
-> 6. jhello the ingutryt 
-> 7. hello the index html file is foun gin the 
-> 8. . 
+> 3. Once In repository mentioned above click on the green button that reads "clone or download"
+> 4. Copy the URL that is on the box that pops out `https://github.com/taimaishuze/sootsplash.html.git`.
+> 5. Open your terminal and navigate to a desire directory.
+> 6. Now do a `git clone https://github.com/taimaishuze/sootsplash.html.git`
+> 7. You now have the Github repository in your local machine.
+> 8. Go bananas making your changes.
+> 9. 
 
 HTML helpful links:
 
