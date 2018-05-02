@@ -6,7 +6,7 @@ Our choices of web server software:
 
 Preliminary plan:
 
-We initially wanted to deploy a web server based on nginx based on Matt's suggestion.  However, Apache was deployed on the server already so we decided to build on that for compatibility and convenience of the entire class.  The deployment was a success with port 443 for secure connection and after doing some research on how to edit html.  Don and Rony were in charge of html coding the website.  They were able to get the foundation of the web page up and running.  They both documented the process under our project board.  Kao documented the process from the beginning [here](https://github.com/taimaishuze/N-Arctica-Web-Server) and in the [README.md](https://github.com/taimaishuze/N-Arctica-Web-Server/blob/master/README.md).  Jorge joined our team a little later and helped with additional ideas on implementing different features of our webpage.
+We initially wanted to deploy a web server based on nginx based on Matt's suggestion.  However, Apache was deployed on the server already so we decided to build on that for compatibility and convenience of the entire class.  The deployment was a success with port 443 for https connection and after doing some research on how to edit html.  Don and Rony were in charge of html coding the website.  They were able to get the foundation of the web page up and running.  They both documented the process under our project board.  Kao documented the process from the beginning [here](https://github.com/taimaishuze/N-Arctica-Web-Server) and in the [README.md](https://github.com/taimaishuze/N-Arctica-Web-Server/blob/master/README.md).  Jorge joined our team a little later and helped with additional ideas on implementing different features of our webpage.
 
 Current plan:
 
@@ -14,7 +14,7 @@ We are working on fine tuning the web page by monitoring the other teams pull re
 
 Future plan:
 
-This will be discussed during this weeks lab time.  We have discussed the possibility of assisting other teams with their web pages once we have completed ours.
+This will be discussed during this weeks lab time.  We have discussed the possibility of assisting other teams with their web pages once we have completed ours.  We will continue to support the web server until further notice.
 
 ### Encountered issues
 - The most difficult issues were probably the simplest: Team name and content.
