@@ -38,3 +38,6 @@ How the bare bones of an HTML file looks like:
 `</html>` #_Closes the html file._
  
 ***
+
+### How to edit the HTML Files
+
