@@ -10,11 +10,11 @@ Preliminary plan:
 
 Current plan:
 
-We are working on fine tuning the web page by monitoring the other teams pull requests to update their web pages.  We will be discussing plans on what additional features we will be implementing for the next week before wrapping up the project.  We have started to utilize the wiki tab of our server repository to document progress.
+>We are working on fine tuning the web page by monitoring the other teams pull requests to update their web pages.  We will be discussing plans on what additional features we will be implementing for the next week before wrapping up the project.  We have started to utilize the wiki tab of our server repository to document progress.
 
 Future plan:
 
-This will be discussed during this weeks lab time.  We have discussed the possibility of assisting other teams with their web pages once we have completed ours.  We will continue to support the web server until further notice.
+>This will be discussed during this weeks lab time.  We have discussed the possibility of assisting other teams with their web pages once we have completed ours.  We will continue to support the web server until further notice.
 
 ### Encountered issues
 - The most difficult issues were probably the simplest: Team name and content.
