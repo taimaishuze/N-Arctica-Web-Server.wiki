@@ -21,8 +21,6 @@ OS we are running Apache on: Ubuntu
 
 # Apache Documentation
 
-All purpose Apache documentation
-
 [All purpose Apache documentation](https://httpd.apache.org/docs/2.4/)
 
 ### How Apache work
