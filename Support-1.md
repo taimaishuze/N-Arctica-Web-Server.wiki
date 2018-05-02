@@ -63,7 +63,8 @@ STEPS TO EDIT THE WEBPAGE VIA GITHUB:
 > 6. Now do a `git clone https://github.com/taimaishuze/sootsplash.html.git`
 > 7. You now have the Github repository in your local machine.
 > 8. Go bananas making your changes.
-> 9. 
+> 9. Do a `git push` to push your edits to the website
+> 10. Your changes will be reviewed and merge to the master branch.
 
 HTML helpful links:
 
