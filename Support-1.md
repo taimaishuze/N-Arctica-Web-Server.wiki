@@ -2,14 +2,14 @@
 
 **My role:**
 * Help out the rest of the team with any support they needed
-* Work together with George to create the content for the N-Arctica web page. 
+* Work together with Jorge to create the content for the N-Arctica web page. 
 * Create extra content the team needed.
 
 ***
 ### Utilizing the web server
-A web server that doesn't host a website is pointless, So we brainstorm ideas as to how we wanted to 
+A web server that doesn't host a website is pointless, so we brainstormed ideas as to how we wanted to 
 utilize the web server and involve the rest of the class. We eventually came to the conclusion that
-having a website that had a web page for each of the teams and a home page that showcased the whole class was the best way to utilize this web server. So in the beginning we were debating as to how we wanted our page to look like. Two different designs were put together one by Don and the other by George. In a minute Don and George will each talk about their individual designs. Our main goal with the website was to not just showcase our team but to include all the other teams as well. We wanted the website to be a tool that the rest of the teams could use to showcase their project. 
+having a website that had a web page for each of the teams and a home page that showcased the whole class was the best way to utilize this web server. So in the beginning we were debating as to how we wanted our page to look like. Two different designs were put together one by Don and the other by Jorge. In a moment, Don and Jorge will each talk about their individual designs. Our main goal with the website was to not just showcase our team but to include all the other teams as well. We wanted the website to be a tool that the rest of the teams could use to showcase their project. 
 
 #### What is HTML and why was it important? 
 HTML stands for Hyper Text Markup Language. HTML is the set of markup symbols or codes placed in a file intended
@@ -45,16 +45,16 @@ STEPS TO EDIT WEBPAGE VIA TERMINAL:
 `ssh name@sootsplash.csci2461.com`
 > 2. Once in your account use this command to change directory to where the html files are located: `cd /var/www/html`
 > 3. Do an `ls -l` to see the files in that directory.
-> 4. Find your `teamsname.html` file
-> 6. nano or vi your teamsname.html to view the source code. `nano teamsname.html`
-> 7. Make your changes under where it reads "Keep content below this lines" Your teams name should be there. 
+> 4. Find your `team_name.html` file
+> 6. nano or vi your team_name.html to view the source code. `nano team_name.html`
+> 7. Make your changes under where it reads "Keep content below this lines" Your team name should be there. 
 > 8. Save your changes. `Ctrl x Enter`
 > 9. Open [https://sootsplash.csci2461.com](https://sootsplash.csci2461.com) in your browser. Navigate to your teams page within the website..the changes should now be visible. 
 
 ***
 
 STEPS TO EDIT THE WEBPAGE VIA GITHUB:
-> 1. Log in to your Github account[https://github.com/](https://github.com/)
+> 1. Log in to your Github account [https://github.com/](https://github.com/)
 > 2. Navigate to the correct repository [https://github.com/taimaishuze/sootsplash.html](https://github.com/taimaishuze/sootsplash.html)
 > 3. ljndnfjnfjngldfnglkdfnnglkdfs
 > 4. jnfdkjfnlndfjfkfiririrkdjlf
@@ -63,7 +63,7 @@ STEPS TO EDIT THE WEBPAGE VIA GITHUB:
 > 7. hello the index html file is foun gin the 
 > 8. . 
 
-HTML helful links:
+HTML helpful links:
 
 * [https://www.w3schools.com/html/](https://www.w3schools.com/html/)
 * [https://www.codecademy.com/learn/learn-html](https://www.codecademy.com/learn/learn-html)
