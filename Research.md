@@ -14,7 +14,7 @@ Current plan:
 
 Future plan:
 
->This will be discussed during this weeks lab time.  We have discussed the possibility of assisting other teams with their web pages once we have completed ours.  We will continue to support the web server until further notice.
+>This will be discussed during this weeks lab time.  We have discussed the possibility of assisting other teams with their web pages once we have completed ours.  We have brought up discussion about additional services such as an email technical service feature.  We will continue to support the web server until further notice.
 
 ### Encountered issues
 - The most difficult issues were probably the simplest: Team name and content.
