@@ -19,25 +19,52 @@ HTML consists of a series of tags typed into a text editor (nano or vi).
 How the bare bones of an HTML file looks like:
 
 
-`<!DOCTYPE html>` _#The first line of code in your file. Identifies the version of HTML contain in you document._ 
-
-`<html lang="en">` _#Its purpose is to indicate that that the document is HTML formatted_ 
-
-`<head>` _#Contains information that describes the web page document._
-
-`<title>MyWebpage</title>` _#Configures the text that will appear in the tittle bar of the browser window._
-
-`<meta charset="utf-8">` _#Character encoding set, in this case utf-8 is used, which is a form of Unicode._
-
-`</head>` _#closes the head section_
-
-`<body>` _#Contains the text and elements that will display directly on the web page in the browser window._
-
-`</body>` _#Closes the body of the webpage._
-
-`</html>` #_Closes the html file._
+> - `<!DOCTYPE html>` _The first line of code in your file. Identifies the version of HTML contain in you document._ 
+> - `<html lang="en">` _Its purpose is to indicate that that the document is HTML formatted_ 
+> - `<head>` _> Contains information that describes the web page document._
+> - `<title>MyWebpage</title>` _#Configures the text that will appear in the tittle bar of the browser window._
+> - `<meta charset="utf-8">` _#Character encoding set, in this case utf-8 is used, which is a form of Unicode._
+> - `</head>` _#closes the head section_
+> - `<body>` _#Contains the text and elements that will display directly on the web page in the browser window._
+> - **Hello World!!**
+> - **Everything inside the body tags is displayed to the Browser window.**
+> - `</body>` _#Closes the body of the webpage._
+> - `</html>` #_Closes the html file._
  
 ***
 
 ### How to edit the HTML Files
 
+We wanted each team to edit their own web page. So I created the following instructions.
+
+***
+
+STEPS TO EDIT WEBPAGE VIA TERMINAL:
+
+> 1. Get access to the `sootsplash.csci2461.com` domain using ssh. The command is:
+`ssh name@sootsplash.csci2461.com`
+> 2. Once in your account use this command to change directory to where the html files are located: `cd /var/www/html`
+> 3. Do an `ls -l` to see the files in that directory.
+> 4. Find your `teamsname.html` file
+> 6. nano or vi your teamsname.html to view the source code. `nano teamsname.html`
+> 7. Make your changes under where it reads "Keep content below this lines" Your teams name should be there. 
+> 8. Save your changes. `Ctrl x Enter`
+> 9. Open [https://sootsplash.csci2461.com](https://sootsplash.csci2461.com) in your browser. Navigate to your teams page within the website..the changes should now be visible. 
+
+***
+
+STEPS TO EDIT THE WEBPAGE VIA GITHUB:
+> 1. Log in to your Github account[https://github.com/](https://github.com/)
+> 2. Navigate to the correct repository [https://github.com/taimaishuze/sootsplash.html](https://github.com/taimaishuze/sootsplash.html)
+> 3. ljndnfjnfjngldfnglkdfnnglkdfs
+> 4. jnfdkjfnlndfjfkfiririrkdjlf
+> 5. kjdkjjdfngndfnglkmgkdmfgkmd
+> 6. jhello the ingutryt 
+> 7. hello the index html file is foun gin the 
+> 8. . 
+
+HTML helful links:
+
+* [https://www.w3schools.com/html/](https://www.w3schools.com/html/)
+* [https://www.codecademy.com/learn/learn-html](https://www.codecademy.com/learn/learn-html)
+* [https://html.com/wp-content/uploads/html-cheat-sheet.pdf](https://html.com/wp-content/uploads/html-cheat-sheet.pdf) 
