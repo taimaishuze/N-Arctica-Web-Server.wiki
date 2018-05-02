@@ -5,15 +5,6 @@
 
 # N-Arctica-Web-Server
 
-### Question that needs to be answer:
-
-* How did we installed Apache?
-* How are we running Apache?
-* How did we deploy Apache?
-* What is Apache running on (Ubuntu?, Debian?)?
-* How did we download Apache?
-* What version of Apache are we running?
-
 
 Website: _https://sootsplash.csci2461.com/nartica.html_
 
@@ -37,7 +28,7 @@ OS we are running Apache on: Ubuntu
 
 By: rarar0
 
-Original source for the documentation: https://github.com/rarar0/TFTPslackersOops/edit/master/DocumentationHTTPS.md
+The original source for the documentation: https://github.com/rarar0/TFTPslackersOops/edit/master/DocumentationHTTPS.md
 
 Matthew directed me toward this source on how to use certbot: 
 
@@ -89,6 +80,7 @@ SSL certificate!
 
 ### Trouble Shooting Apache
 
+[Apache Website](https://httpd.apache.org/docs/2.4/)
 
 ***
 ### Deployment
