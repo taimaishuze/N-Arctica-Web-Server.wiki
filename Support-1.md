@@ -71,3 +71,6 @@ HTML helpful links:
 * [https://www.w3schools.com/html/](https://www.w3schools.com/html/)
 * [https://www.codecademy.com/learn/learn-html](https://www.codecademy.com/learn/learn-html)
 * [https://html.com/wp-content/uploads/html-cheat-sheet.pdf](https://html.com/wp-content/uploads/html-cheat-sheet.pdf) 
+
+| Problems | Solved |
+|----------------|--------------|
