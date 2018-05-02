@@ -23,7 +23,7 @@ OS we are running Apache on: Ubuntu
 
 All purpose Apache documentation
 
-[Apache](https://httpd.apache.org/docs/2.4/)
+[All purpose Apache documentation](https://httpd.apache.org/docs/2.4/)
 
 ### How Apache work
 
