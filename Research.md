@@ -1,4 +1,4 @@
-# N-Artica Web Server
+# N-Arctica Web Server
 
 Our choices of web server software:
 * [nginx](http://nginx.org/)
