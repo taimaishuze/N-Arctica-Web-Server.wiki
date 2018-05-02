@@ -2,7 +2,7 @@
 
 Our choices of web server software:
 * [nginx](http://nginx.org/)
-* Apache 2.0
+* [Apache 2.4](https://httpd.apache.org/docs/2.4/)
 
 Preliminary plan:
 
